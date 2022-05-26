@@ -1,15 +1,15 @@
 Welcome to the juegoahorcado.github.io wiki!
 
-Bienvenidos al _juego del ahorcado _el juego del ahorcado como su nombre lo dice hace referencia al mitico juego que jugamos com papel y lapiz pero en una web 
+Bienvenidos al _juego del ahorcado _el juego del ahorcado como su nombre lo dice hace referencia al mitico juego que jugamos con papel y lapiz pero en una web 
 
 contenido del juego : 
 * opcion para agragrar una palabra 
-* opcion para rendirce 
+* opcion para rendirse 
 * opcion de nuevo juego 
 * y mas...
 
 
-Nota en el momento de agregar una palabra la palabra aparecera cuando el juego lo decida pero quedara guardada 
+Nota en el momento de agregar una palabra la palabra se coloca  cuando el juego lo decida pero quedara guardada 
 
  a disfrutar......
 
